@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width,initial-scale=1">
 <meta name="theme-color" content="#152b58">
-<title>PDF to Word </title>
+<title>PDF to Word PRO MAX – تحويل PDF إلى Word مع OCR | LAFDAL YAHIA</title>
 <meta name="description" content="حوّل ملفات PDF إلى Word بصيغة DOCX مع OCR للعربية والفرنسية والإنجليزية. أدوات لدمج وتقسيم وترتيب وتدوير صفحات PDF، مع معالجة الملفات محلياً على جهازك.">
 <meta name="keywords" content="PDF to Word, تحويل PDF إلى Word, PDF en Word, convertisseur PDF Word, OCR Arabic, OCR français, OCR English, PDF DOCX, PDF tools, دمج PDF, تقسيم PDF, LAFDAL YAHIA">
 <meta name="author" content="LAFDAL YAHIA">
@@ -23,9 +23,9 @@
 <meta name="twitter:description" content="Convert PDF to Word DOCX with Arabic, French and English OCR.">
 <meta name="twitter:image" content="img/LAFF512.png">
 <meta name="format-detection" content="telephone=no">
+<link rel="canonical" href="https://lafdal1994-ai.github.io/">
 <meta name="google-adsense-account" content="ca-pub-4061762022306451">
-<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4061762022306451"
-     crossorigin="anonymous"></script>
+
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
@@ -59,6 +59,12 @@ body{background:#f5f7fb;color:var(--ink);font-family:system-ui,-apple-system,"Se
 .form-select,.form-control{border-color:#dfe5ef}.section-title{font-weight:750}.hidden{display:none!important}
 .feature-icon{width:45px;height:45px;border-radius:13px;background:#edf2ff;color:var(--brand);display:grid;place-items:center;font-size:22px}
 .muted{color:var(--muted)}
+
+#pdf-guide{line-height:1.75}
+#pdf-guide .accordion-button{font-size:.95rem;font-weight:650;background:transparent;box-shadow:none}
+#pdf-guide .accordion-button:not(.collapsed){color:var(--brand)}
+#pdf-guide a{color:var(--brand)}
+
 .about-modal .modal-content{border:0;border-radius:22px;overflow:hidden;box-shadow:0 20px 70px #10264b25}
 .about-header{background:linear-gradient(125deg,#152b58,#2457d6);color:white;padding:28px 20px;text-align:center}
 .about-logo{width:75px;height:75px;border-radius:20px;background:#ffffff20;display:grid;place-items:center;margin:0 auto 12px;font-size:38px}
@@ -119,7 +125,7 @@ body{background:#f5f7fb;color:var(--ink);font-family:system-ui,-apple-system,"Se
 </div></nav>
 
 <main class="container py-4">
-<section hidden class="hero mb-4"><div class="row align-items-center"><div class="col-lg-8"><span class="badge bg-light text-primary mb-3">OCR PRO MAX</span><h1 class="fw-bold mb-3" data-i="heroTitle">حوّل ملفات PDF إلى Word بسهولة</h1><p class="mb-0" data-i="heroDesc">استخراج النصوص من الملفات العادية والممسوحة ضوئياً، مع أدوات متقدمة لإدارة صفحات PDF.</p></div><div class="col-lg-4 text-center d-none d-lg-block"><i class="bi bi-file-earmark-pdf" style="font-size:95px;opacity:.35"></i><i class="bi bi-arrow-left-right mx-3" style="font-size:28px"></i><i class="bi bi-file-earmark-word" style="font-size:95px;opacity:.75"></i></div></div></section>
+<section class="hero mb-4" aria-labelledby="pageHeroTitle"><div class="row align-items-center"><div class="col-lg-8"><span class="badge bg-light text-primary mb-3">OCR PRO MAX</span><h1 id="pageHeroTitle" class="fw-bold mb-3" data-i="heroTitle">حوّل ملفات PDF إلى Word بسهولة</h1><p class="mb-0" data-i="heroDesc">استخراج النصوص من الملفات العادية والممسوحة ضوئياً، مع أدوات متقدمة لإدارة صفحات PDF.</p></div><div class="col-lg-4 text-center d-none d-lg-block"><i class="bi bi-file-earmark-pdf" style="font-size:95px;opacity:.35"></i><i class="bi bi-arrow-left-right mx-3" style="font-size:28px"></i><i class="bi bi-file-earmark-word" style="font-size:95px;opacity:.75"></i></div></div></section>
 <div class="row g-4"><div class="col-lg-8">
 <section class="card p-3 p-md-4 mb-4">
  <div class="d-flex justify-content-between align-items-center mb-3"><h5 class="section-title mb-0" data-i="convertTitle">تحويل PDF إلى Word</h5><span class="badge text-bg-primary">DOCX</span></div>
@@ -147,6 +153,72 @@ body{background:#f5f7fb;color:var(--ink);font-family:system-ui,-apple-system,"Se
  <div class="small muted mt-2" data-i="reorderHint">للترتيب: اكتب أرقام الصفحات بالترتيب المطلوب، مثل 3,1,2,4.</div><div id="toolMessage" class="mt-3"></div>
 </section>
 </div><div class="col-lg-4"><section hidden class="card p-3 p-md-4"><h5 class="section-title mb-2" data-i="history">آخر العمليات</h5><div id="history" class="small muted" data-i="noHistory">لا توجد عمليات بعد.</div><button id="clearHistory" class="btn btn-sm btn-link px-0 mt-2" data-i="clearHistory">مسح السجل</button></section></div></div>
+
+
+<section class="card p-3 p-md-4 my-4" id="pdf-guide" aria-labelledby="guideTitle">
+ <div class="mb-3">
+  <span class="badge text-bg-primary mb-2">PDF TO WORD PRO MAX</span>
+  <h2 class="section-title h4 mb-2" id="guideTitle">دليل تحويل ملفات PDF إلى Word</h2>
+  <p class="muted mb-0">أداة لتحويل المستندات وإدارة صفحات PDF مباشرة من المتصفح، مع خيارات للتعرف الضوئي على النصوص العربية والفرنسية والإنجليزية.</p>
+ </div>
+ <div class="row g-3">
+  <div class="col-md-6">
+   <h3 class="h6 fw-bold"><i class="bi bi-file-earmark-word text-primary me-2"></i>ما الذي يمكنك فعله؟</h3>
+   <ul class="small mb-0">
+    <li>تحويل ملفات PDF إلى مستندات Word بصيغة DOCX.</li>
+    <li>استخدام OCR لاستخراج النصوص من الصفحات الممسوحة ضوئياً.</li>
+    <li>اختيار نمط مرئي أو هجين أو نص قابل للتحرير.</li>
+    <li>دمج ملفات PDF وتقسيمها واستخراج صفحات محددة.</li>
+    <li>حذف الصفحات أو تدويرها أو إعادة ترتيبها.</li>
+    <li>تصدير صفحات PDF كصور PNG.</li>
+   </ul>
+  </div>
+  <div class="col-md-6">
+   <h3 class="h6 fw-bold"><i class="bi bi-list-check text-primary me-2"></i>طريقة الاستخدام</h3>
+   <ol class="small mb-0">
+    <li>اختر ملف PDF من جهازك أو اسحبه إلى منطقة الاختيار.</li>
+    <li>حدد لغة OCR المناسبة للمستند.</li>
+    <li>اختر طريقة الحفاظ على التنسيق التي تناسب حاجتك.</li>
+    <li>اضغط على «تحويل إلى Word» وانتظر اكتمال المعالجة.</li>
+    <li>نزّل ملف DOCX الناتج إلى جهازك.</li>
+   </ol>
+  </div>
+ </div>
+ <hr>
+ <div class="row g-3">
+  <div class="col-md-6">
+   <h3 class="h6 fw-bold">اختيار نمط التحويل</h3>
+   <p class="small mb-1"><strong>مطابقة الأصل:</strong> يحافظ على شكل الصفحات بإدراجها كصور داخل Word، لذلك لا يكون نص الصفحة قابلاً للتحرير.</p>
+   <p class="small mb-1"><strong>الهجين:</strong> يضيف نص OCR قابلاً للتحرير إلى جانب الصفحات الأصلية.</p>
+   <p class="small mb-0"><strong>النص القابل للتحرير:</strong> يركز على استخراج النص، وقد يختلف ترتيب الأعمدة والجداول والتنسيق عن ملف PDF الأصلي.</p>
+  </div>
+  <div class="col-md-6">
+   <h3 class="h6 fw-bold">الخصوصية ومعالجة الملفات</h3>
+   <p class="small mb-0">تتم معالجة ملفات PDF محلياً داخل المتصفح ولا يُرسل محتوى الملف إلى خادم التطبيق. تُحمّل بعض مكتبات المعالجة من مصادر خارجية عبر الإنترنت. راجع <a href="./privacy.html">سياسة الخصوصية</a> لمعرفة التفاصيل.</p>
+  </div>
+ </div>
+ <hr>
+ <h3 class="h6 fw-bold mb-3">أسئلة شائعة</h3>
+ <div class="accordion accordion-flush" id="pdfGuideFaq">
+  <div class="accordion-item">
+   <h4 class="accordion-header"><button class="accordion-button collapsed px-0" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq1" aria-expanded="false" aria-controls="guideFaq1">هل يمكن تحويل ملف PDF ممسوح ضوئياً؟</button></h4>
+   <div id="guideFaq1" class="accordion-collapse collapse" data-bs-parent="#pdfGuideFaq"><div class="accordion-body px-0 small">نعم، يمكنك تفعيل OCR واختيار العربية أو الفرنسية أو الإنجليزية لاستخراج النص من الصفحات المصوّرة. تعتمد النتيجة على وضوح الصورة وجودة المسح الضوئي.</div></div>
+  </div>
+  <div class="accordion-item">
+   <h4 class="accordion-header"><button class="accordion-button collapsed px-0" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq2" aria-expanded="false" aria-controls="guideFaq2">هل يحتفظ ملف Word بالتنسيق الأصلي؟</button></h4>
+   <div id="guideFaq2" class="accordion-collapse collapse" data-bs-parent="#pdfGuideFaq"><div class="accordion-body px-0 small">يعتمد ذلك على نمط التحويل. نمط مطابقة الأصل يحافظ على مظهر الصفحة كصورة، أما نمط النص القابل للتحرير فقد ينتج تنسيقاً تقريبياً.</div></div>
+  </div>
+  <div class="accordion-item">
+   <h4 class="accordion-header"><button class="accordion-button collapsed px-0" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq3" aria-expanded="false" aria-controls="guideFaq3">هل يتم رفع ملفاتي إلى خادم التطبيق؟</button></h4>
+   <div id="guideFaq3" class="accordion-collapse collapse" data-bs-parent="#pdfGuideFaq"><div class="accordion-body px-0 small">تتم معالجة ملفات PDF محلياً داخل المتصفح وفق تصميم التطبيق. راجع سياسة الخصوصية للاطلاع على تفاصيل البيانات والمكتبات الخارجية.</div></div>
+  </div>
+  <div class="accordion-item">
+   <h4 class="accordion-header"><button class="accordion-button collapsed px-0" type="button" data-bs-toggle="collapse" data-bs-target="#guideFaq4" aria-expanded="false" aria-controls="guideFaq4">ماذا أفعل إذا لم يكن النص المستخرج دقيقاً؟</button></h4>
+   <div id="guideFaq4" class="accordion-collapse collapse" data-bs-parent="#pdfGuideFaq"><div class="accordion-body px-0 small">جرّب تحديد لغة OCR الصحيحة، واستخدم ملفاً أوضح وأعلى دقة. قد تتأثر النتائج بالخطوط غير الواضحة أو الصفحات المائلة أو المختلطة اللغات.</div></div>
+  </div>
+ </div>
+ <div class="small muted mt-3">© 2026 LAFDAL YAHIA · PDF to Word PRO MAX</div>
+</section>
 
 <footer class="text-center footer py-4 small">
   <div class="mb-2">PDF to Word · <span data-seo="by">Created by LAFDAL YAHIA</span></div>
@@ -212,6 +284,7 @@ body{background:#f5f7fb;color:var(--ink);font-family:system-ui,-apple-system,"Se
   const isCordovaApp = !!(window.cordova || window.Capacitor);
   const isWebBrowser = !isCordovaApp && !['file:', 'content:'].includes(window.location.protocol);
   if (!isWebBrowser) return;
+  if (document.querySelector('script[data-adsense="web-only"]')) return;
 
   const adsense = document.createElement('script');
   adsense.async = true;
