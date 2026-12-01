@@ -1,0 +1,1052 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#152b58">
+<title>PDF to Word </title>
+<meta name="description" content="حوّل ملفات PDF إلى Word بصيغة DOCX مع OCR للعربية والفرنسية والإنجليزية. أدوات لدمج وتقسيم وترتيب وتدوير صفحات PDF، مع معالجة الملفات محلياً على جهازك.">
+<meta name="keywords" content="PDF to Word, تحويل PDF إلى Word, PDF en Word, convertisseur PDF Word, OCR Arabic, OCR français, OCR English, PDF DOCX, PDF tools, دمج PDF, تقسيم PDF, LAFDAL YAHIA">
+<meta name="author" content="LAFDAL YAHIA">
+<meta name="robots" content="index,follow,max-image-preview:large,max-snippet:-1,max-video-preview:-1">
+<meta name="googlebot" content="index,follow">
+<meta name="application-name" content="PDF to Word PRO MAX">
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="LAFDAL YAHIA">
+<meta property="og:title" content="PDF to Word ">
+<meta property="og:description" content="Convert PDF files to editable Word DOCX with multilingual OCR and useful PDF tools. Arabic, French and English.">
+<meta property="og:image" content="img/LAFF512.png">
+<meta property="og:image:alt" content="PDF to Word PRO MAX application icon">
+<meta property="og:locale" content="ar_DZ">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:title" content="PDF to Word PRO MAX">
+<meta name="twitter:description" content="Convert PDF to Word DOCX with Arabic, French and English OCR.">
+<meta name="twitter:image" content="img/LAFF512.png">
+<meta name="format-detection" content="telephone=no">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "PDF to Word PRO MAX",
+  "alternateName": ["PDF to Word PRO", "PDF Word Converter by LAFDAL YAHIA"],
+  "applicationCategory": "UtilitiesApplication",
+  "operatingSystem": "Android, Windows, macOS, Linux, iOS, Web Browser",
+  "description": "Convert PDF documents to Word DOCX with Arabic, French and English OCR. Includes PDF merge, split, page deletion, rotation, reordering and page image export. PDF files are processed locally in the browser.",
+  "inLanguage": ["ar", "fr", "en"],
+  "author": {"@type": "Person", "name": "LAFDAL YAHIA"},
+  "featureList": ["PDF to Word DOCX conversion", "Arabic, French and English OCR", "Visual, hybrid and editable text output modes", "Merge and split PDF files", "Delete, rotate and reorder PDF pages", "Export PDF pages as PNG images", "Local browser-based PDF processing"]
+}
+</script>
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+<link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
+<style>
+:root{--brand:#2457d6;--ink:#17233b;--muted:#6b7890;--line:#e7ebf2;--soft:#f4f7fc}
+*{box-sizing:border-box}
+body{background:#f5f7fb;color:var(--ink);font-family:system-ui,-apple-system,"Segoe UI",sans-serif}
+.navbar{background:#fff;border-bottom:1px solid var(--line)}
+.brand-mark{width:40px;height:40px;border-radius:12px;background:linear-gradient(135deg,#2457d6,#6d8fff);color:#fff;display:grid;place-items:center;font-size:21px}
+.hero{background:linear-gradient(120deg,#152b58,#2457d6);color:#fff;border-radius:22px;padding:32px;overflow:hidden}
+.hero p{color:#dbe5ff}
+.card{border:1px solid var(--line);border-radius:16px;box-shadow:0 5px 20px #1b31500a}
+.dropzone{border:2px dashed #b9c8e5;border-radius:16px;background:#fbfcff;padding:34px;text-align:center;cursor:pointer;transition:.2s}
+.dropzone.drag,.dropzone:hover{border-color:var(--brand);background:#f1f5ff}
+.btn-primary{background:var(--brand);border-color:var(--brand)}
+.progress{height:9px}.page-chip{border:1px solid var(--line);border-radius:10px;padding:8px 10px;background:#fff}
+.tool-btn{min-width:125px}.status{font-size:.9rem}.footer{color:#8290a6}
+.form-select,.form-control{border-color:#dfe5ef}.section-title{font-weight:750}.hidden{display:none!important}
+.feature-icon{width:45px;height:45px;border-radius:13px;background:#edf2ff;color:var(--brand);display:grid;place-items:center;font-size:22px}
+.muted{color:var(--muted)}
+.about-modal .modal-content{border:0;border-radius:22px;overflow:hidden;box-shadow:0 20px 70px #10264b25}
+.about-header{background:linear-gradient(125deg,#152b58,#2457d6);color:white;padding:28px 20px;text-align:center}
+.about-logo{width:75px;height:75px;border-radius:20px;background:#ffffff20;display:grid;place-items:center;margin:0 auto 12px;font-size:38px}
+.about-logo i{color:white}.about-header p{color:#dbe5ff}
+.founder-card{background:#f4f7fc;border:1px solid #e7ebf2;border-radius:16px;padding:17px}
+.founder-photo{width:95px;height:95px;border-radius:50%;object-fit:cover;border:4px solid white;box-shadow:0 3px 15px #00000015}
+.about-feature{display:flex;align-items:flex-start;gap:12px;padding:12px;border:1px solid #e7ebf2;border-radius:13px;height:100%;background:white}
+.about-feature i{color:#2457d6;font-size:23px;flex-shrink:0}
+.about-section-title{font-weight:750;margin-bottom:14px}
+.about-privacy{background:#edf7f1;border:1px solid #d5ecde;border-radius:14px;padding:16px}
+.about-step{display:flex;gap:12px;align-items:flex-start;margin-bottom:15px}
+.about-step-number{min-width:32px;height:32px;border-radius:10px;background:#edf2ff;color:#2457d6;display:grid;place-items:center;font-weight:bold}
+.about-modal .modal-body{padding:22px}.about-modal .modal-footer{border-top:1px solid #e7ebf2}
+#appSplash{position:fixed;inset:0;z-index:99999;background:radial-gradient(ellipse at 50% 40%,#2457d6 0%,transparent 45%),linear-gradient(145deg,#081631,#102d69 55%,#07142d);display:flex;align-items:center;justify-content:center;overflow:hidden;color:#fff;opacity:1;visibility:visible;transition:opacity .65s ease,visibility .65s ease}
+#appSplash.hide{opacity:0;visibility:hidden;pointer-events:none}
+.splash-content{position:relative;z-index:2;text-align:center;padding:20px;animation:splashEnter 1s ease both}
+.splash-logo-wrap{width:165px;height:165px;position:relative;margin:0 auto 28px;display:grid;place-items:center}
+.splash-logo{width:135px;height:135px;object-fit:cover;border-radius:30px;box-shadow:0 0 35px #58aaff70;animation:logoFloat 3s ease-in-out infinite;z-index:2}
+.splash-ring{position:absolute;inset:0;border:2px solid transparent;border-top-color:#65c9ff;border-bottom-color:#6c91ff;border-radius:50%;animation:splashRotate 3s linear infinite}
+#appSplash h1{font-size:clamp(27px,6vw,38px);font-weight:850;letter-spacing:-1px;margin:0}
+.splash-pro{font-size:18px;font-weight:800;letter-spacing:7px;color:#7ac9ff;margin-top:5px}
+#appSplash p{color:#c8dcff;margin-top:22px;font-size:14px}
+.splash-loader{display:flex;align-items:center;justify-content:center;gap:6px;height:30px;margin-top:24px}
+.splash-loader span{width:5px;height:12px;border-radius:10px;background:#65c9ff;animation:splashWave .8s ease-in-out infinite alternate}
+.splash-loader span:nth-child(2){animation-delay:.15s}.splash-loader span:nth-child(3){animation-delay:.3s}.splash-loader span:nth-child(4){animation-delay:.45s}.splash-loader span:nth-child(5){animation-delay:.6s}
+.splash-loading{color:#b5cbef;font-size:12px;margin-top:8px}
+.splash-footer{position:absolute;bottom:35px;display:flex;flex-direction:column;align-items:center;gap:5px;font-size:10px;letter-spacing:3px;color:#8daee0}
+.splash-footer strong{color:white;font-size:13px;letter-spacing:2px}
+.splash-glow{position:absolute;width:260px;height:260px;border-radius:50%;filter:blur(80px);opacity:.25}
+.glow-one{background:#168bff;top:-100px;left:-100px}.glow-two{background:#624bff;bottom:-100px;right:-100px}
+@keyframes splashRotate{to{transform:rotate(360deg)}}
+@keyframes logoFloat{0%,100%{transform:translateY(0) scale(1)}50%{transform:translateY(-9px) scale(1.04)}}
+@keyframes splashWave{from{height:8px;opacity:.5}to{height:27px;opacity:1}}
+@keyframes splashEnter{from{opacity:0;transform:translateY(25px)}to{opacity:1;transform:translateY(0)}}
+@media(prefers-reduced-motion:reduce){#appSplash *,#appSplash *::before{animation:none!important}}
+@media(max-width:767px){.hero{padding:23px}.hero h1{font-size:1.7rem}.dropzone{padding:25px 12px}.tool-btn{width:100%}}
+</style>
+</head>
+<body>
+<div id="appSplash">
+ <div class="splash-glow glow-one"></div><div class="splash-glow glow-two"></div>
+ <div class="splash-content">
+  <div class="splash-logo-wrap"><div class="splash-ring"></div><img src="img/LAFF512.png" class="splash-logo" alt="PDF to Word "></div>
+  <h1>PDF to Word</h1><div class="splash-pro">PRO MAX</div>
+  <p data-i="splashDesc">Convert PDF to Word with OCR</p>
+  <div class="splash-loader"><span></span><span></span><span></span><span></span><span></span></div>
+  <div class="splash-loading" data-i="splashLoading">جاري تجهيز التطبيق...</div>
+ </div>
+ <div class="splash-footer"><span>POWERED BY</span><strong>LAFDAL YAHIA</strong></div>
+</div>
+
+<nav class="navbar sticky-top"><div class="container py-2 d-flex align-items-center justify-content-between">
+ <div class="d-flex align-items-center gap-2"><div class="brand-mark"><i class="bi bi-file-earmark-word"></i></div><div><div class="fw-bold">PDF to Word <span class="text-primary"></span></div><small class="muted">OCR • Layout • PDF Tools</small></div></div>
+ <div class="d-flex align-items-center gap-2">
+  <button class="btn btn-outline-primary btn-sm" data-bs-toggle="modal" data-bs-target="#aboutModal"><i class="bi bi-info-circle me-1"></i><span data-i="aboutApp">حول التطبيق</span></button>
+  <select id="language" class="form-select form-select-sm" style="width:125px" aria-label="Language"><option value="ar">العربية</option><option value="fr">Français</option><option value="en">English</option></select>
+ </div>
+</div></nav>
+
+<main class="container py-4">
+<section hidden class="hero mb-4"><div class="row align-items-center"><div class="col-lg-8"><span class="badge bg-light text-primary mb-3">OCR PRO MAX</span><h1 class="fw-bold mb-3" data-i="heroTitle">حوّل ملفات PDF إلى Word بسهولة</h1><p class="mb-0" data-i="heroDesc">استخراج النصوص من الملفات العادية والممسوحة ضوئياً، مع أدوات متقدمة لإدارة صفحات PDF.</p></div><div class="col-lg-4 text-center d-none d-lg-block"><i class="bi bi-file-earmark-pdf" style="font-size:95px;opacity:.35"></i><i class="bi bi-arrow-left-right mx-3" style="font-size:28px"></i><i class="bi bi-file-earmark-word" style="font-size:95px;opacity:.75"></i></div></div></section>
+<div class="row g-4"><div class="col-lg-8">
+<section class="card p-3 p-md-4 mb-4">
+ <div class="d-flex justify-content-between align-items-center mb-3"><h5 class="section-title mb-0" data-i="convertTitle">تحويل PDF إلى Word</h5><span class="badge text-bg-primary">DOCX</span></div>
+ <div id="dropzone" class="dropzone"><i class="bi bi-cloud-arrow-up text-primary" style="font-size:42px"></i><h5 class="mt-2" data-i="dropTitle">اسحب ملف PDF إلى هنا</h5><p class="muted mb-3" data-i="dropSub">أو اختر ملفاً من جهازك — يدعم ملفات PDF متعددة</p><button class="btn btn-primary" id="chooseBtn"><i class="bi bi-folder2-open me-1"></i><span data-i="choose">اختيار ملف PDF</span></button><input id="pdfInput" type="file" accept="application/pdf,.pdf" multiple hidden></div>
+ <div id="fileList" class="mt-3"></div>
+ <div class="row g-3 mt-1">
+  <div class="col-md-6"><label class="form-label fw-semibold" data-i="ocrLang">لغة التعرف الضوئي OCR</label><select id="ocrLangSelect" class="form-select"><option value="ara+fra+eng">العربية + الفرنسية + الإنجليزية</option><option value="ara">العربية</option><option value="fra">Français</option><option value="eng">English</option><option value="fra+eng">Français + English</option></select></div>
+  <div class="col-md-6"><label class="form-label fw-semibold" data-i="layout">طريقة الحفاظ على التنسيق</label><select id="layoutMode" class="form-select"><option value="hybrid" data-i="hybridMode" >هجين: الأصل + نص OCR قابل للتحرير</option><option value="visual" data-i="visualExact"selected>مطابقة الأصل (صور الصفحات)</option><option value="text" data-i="textOnly">نص قابل للتحرير (تنسيق تقريبي)</option></select></div>
+ </div>
+ <div class="form-check mt-3"><input class="form-check-input" type="checkbox" id="forceOcr"><label class="form-check-label" for="forceOcr" data-i="forceOcr">استخدام OCR لجميع الصفحات حتى لو كان النص قابلاً للتحديد</label></div>
+ <div class="d-flex flex-wrap gap-2 mt-4">
+  <button id="convertBtn" class="btn btn-primary px-4" disabled><i class="bi bi-file-earmark-word me-2"></i><span data-i="convert">تحويل إلى Word</span></button>
+  <button id="clearBtn" class="btn btn-outline-secondary" disabled><i class="bi bi-trash me-1"></i><span data-i="clear">إزالة الملفات</span></button>
+  <button id="premiumOcrBtn" class="btn btn-warning px-4" disabled><i class="bi bi-stars me-2"></i><span data-i="premiumOcr">OCR Premium 300 DPI — مشاهدة إعلان</span></button>
+ </div>
+ <div id="premiumMessage" class="small muted mt-2" aria-live="polite"></div>
+ <div id="progressWrap" class="mt-4 hidden"><div class="d-flex justify-content-between mb-2"><span id="progressLabel" class="status">...</span><span id="progressPct" class="status">0%</span></div><div class="progress"><div id="progressBar" class="progress-bar progress-bar-striped progress-bar-animated" style="width:0%"></div></div><div id="log" class="small muted mt-2"></div></div>
+ <div id="message" class="mt-3"></div>
+</section>
+
+<section class="card p-3 p-md-4"><h5 class="section-title mb-3" data-i="pdfTools">أدوات PDF</h5><p class="muted" data-i="pdfToolsDesc">اختر ملفاً ثم نفّذ العملية المطلوبة. لا تُرفع ملفاتك إلى خادم التطبيق.</p>
+ <div class="row g-2"><div class="col-md-6"><label class="form-label" data-i="pdfSource">ملف PDF للعمل عليه</label><input id="toolFile" type="file" accept="application/pdf,.pdf" class="form-control"></div><div class="col-md-6"><label class="form-label" data-i="pages">أرقام الصفحات / النطاق</label><input id="pageRange" class="form-control" placeholder="مثال: 1-3,5,8"></div></div>
+ <div class="d-flex flex-wrap gap-2 mt-3"><button class="btn btn-outline-primary tool-btn" data-tool="split"><i class="bi bi-scissors me-1"></i><span data-i="split">تقسيم / استخراج</span></button><button class="btn btn-outline-primary tool-btn" data-tool="delete"><i class="bi bi-file-earmark-x me-1"></i><span data-i="delete">حذف الصفحات</span></button><button class="btn btn-outline-primary tool-btn" data-tool="rotate"><i class="bi bi-arrow-clockwise me-1"></i><span data-i="rotate">تدوير 90°</span></button><button class="btn btn-outline-primary tool-btn" data-tool="reorder"><i class="bi bi-sort-numeric-down me-1"></i><span data-i="reorder">ترتيب الصفحات</span></button><button class="btn btn-outline-primary tool-btn" data-tool="images"><i class="bi bi-images me-1"></i><span data-i="images">استخراج صور الصفحات</span></button></div>
+ <hr><div class="d-flex flex-wrap align-items-center gap-2"><label class="form-label mb-0" data-i="mergeFiles">دمج ملفات PDF:</label><input id="mergeFiles" type="file" accept="application/pdf,.pdf" multiple class="form-control" style="max-width:330px"><button id="mergeBtn" class="btn btn-primary" data-i="merge">دمج الملفات</button></div>
+ <div class="small muted mt-2" data-i="reorderHint">للترتيب: اكتب أرقام الصفحات بالترتيب المطلوب، مثل 3,1,2,4.</div><div id="toolMessage" class="mt-3"></div>
+</section>
+</div><div class="col-lg-4"><section hidden class="card p-3 p-md-4"><h5 class="section-title mb-2" data-i="history">آخر العمليات</h5><div id="history" class="small muted" data-i="noHistory">لا توجد عمليات بعد.</div><button id="clearHistory" class="btn btn-sm btn-link px-0 mt-2" data-i="clearHistory">مسح السجل</button></section></div></div>
+
+<footer class="text-center footer py-4 small">PDF to Word · <span data-seo="by">Created by LAFDAL YAHIA</span></footer>
+</main>
+
+<div class="modal fade about-modal" id="aboutModal" tabindex="-1" aria-labelledby="aboutModalTitle" aria-hidden="true">
+ <div class="modal-dialog modal-dialog-centered modal-lg modal-dialog-scrollable"><div class="modal-content">
+  <div class="about-header position-relative">
+   <button type="button" class="btn-close btn-close-white position-absolute top-0 end-0 m-3" data-bs-dismiss="modal" aria-label="Close"></button>
+   <div class="about-logo"><i class="bi bi-file-earmark-word"></i></div><h4 class="fw-bold" id="aboutModalTitle">PDF to Word PRO MAX</h4>
+   <p class="mb-0" data-i="aboutSubtitle">أداة احترافية لتحويل وإدارة ملفات PDF</p><hr>
+   <img src="img/laf.jpg" class="img-fluid rounded" alt="LAFDAL YAHIA">
+  </div>
+  <div class="modal-body">
+   <section class="mb-4"><h5 class="about-section-title"><i class="bi bi-info-circle text-primary me-2"></i><span data-i="aboutTitle">حول التطبيق</span></h5><p class="muted mb-0" data-i="aboutDescription">PDF to Word PRO MAX هو تطبيق متخصص في تحويل ملفات PDF إلى مستندات Word قابلة للتحرير، مع دعم OCR وأدوات متقدمة لإدارة ملفات PDF.</p></section><hr>
+   <section class="mb-4"><h5 class="about-section-title"><i class="bi bi-gear text-primary me-2"></i><span data-i="howTitle">كيف يعمل التطبيق؟</span></h5>
+    <div class="about-step"><div class="about-step-number">1</div><div><strong data-i="step1Title">اختيار الملف</strong><p class="muted small mb-0" data-i="step1Desc">اختر ملف PDF من جهازك أو اسحبه إلى منطقة التحميل.</p></div></div>
+    <div class="about-step"><div class="about-step-number">2</div><div><strong data-i="step2Title">تحديد إعدادات التحويل</strong><p class="muted small mb-0" data-i="step2Desc">اختر لغة OCR وطريقة الحفاظ على تنسيق المستند.</p></div></div>
+    <div class="about-step"><div class="about-step-number">3</div><div><strong data-i="step3Title">المعالجة والتحويل</strong><p class="muted small mb-0" data-i="step3Desc">يستخرج التطبيق النصوص ويعالج صفحات PDF.</p></div></div>
+    <div class="about-step mb-0"><div class="about-step-number">4</div><div><strong data-i="step4Title">تنزيل النتيجة</strong><p class="muted small mb-0" data-i="step4Desc">احصل على ملف Word بصيغة DOCX على جهازك.</p></div></div>
+   </section><hr>
+   <section class="mb-4"><h5 class="about-section-title"><i class="bi bi-person-badge text-primary me-2"></i><span data-i="founderTitle">المؤسس والمطور</span></h5>
+    <div class="founder-card"><div class="d-flex align-items-center gap-3 flex-wrap"><img src="img/yahia.jpg" class="founder-photo" alt="LAFDAL YAHIA" onerror="this.style.display='none'"><div><h5 class="fw-bold mb-1">LAFDAL YAHIA</h5><div class="text-primary small fw-semibold" data-i="founderRole">مهندس ومطور تطبيقات ومواقع</div><p class="muted small mt-2 mb-0" data-i="founderDesc">تطوير حلول رقمية وأدوات تقنية لخدمة المستخدمين.</p></div></div><div class="small muted mt-3"><i class="bi bi-code-slash me-1"></i><span data-i="createdBy">Created by LAFDAL YAHIA</span></div></div>
+   </section><hr>
+   <section class="mb-4"><h5 class="about-section-title"><i class="bi bi-stars text-primary me-2"></i><span data-i="featuresTitle">مميزات التطبيق</span></h5><div class="row g-2">
+    <div class="col-md-6"><div class="about-feature"><i class="bi bi-file-earmark-word"></i><div><strong data-i="feature1Title">تحويل PDF إلى Word</strong><p class="small muted mb-0" data-i="feature1Desc">إنشاء مستندات DOCX قابلة للتحرير.</p></div></div></div>
+    <div class="col-md-6"><div class="about-feature"><i class="bi bi-translate"></i><div><strong data-i="feature2Title">OCR متعدد اللغات</strong><p class="small muted mb-0" data-i="feature2Desc">العربية والفرنسية والإنجليزية.</p></div></div></div>
+    <div class="col-md-6"><div class="about-feature"><i class="bi bi-layout-text-window"></i><div><strong data-i="feature3Title">الحفاظ على التنسيق</strong><p class="small muted mb-0" data-i="feature3Desc">أنماط مرئية وهجينة ونصوص قابلة للتحرير.</p></div></div></div>
+    <div class="col-md-6"><div class="about-feature"><i class="bi bi-files"></i><div><strong data-i="feature4Title">إدارة ملفات PDF</strong><p class="small muted mb-0" data-i="feature4Desc">دمج وتقسيم وحذف وترتيب وتدوير الصفحات.</p></div></div></div>
+    <div class="col-md-6"><div class="about-feature"><i class="bi bi-images"></i><div><strong data-i="feature5Title">استخراج الصور</strong><p class="small muted mb-0" data-i="feature5Desc">تصدير صفحات PDF كصور PNG.</p></div></div></div>
+    <div class="col-md-6"><div class="about-feature"><i class="bi bi-lightning-charge"></i><div><strong data-i="feature6Title">سهولة الاستخدام</strong><p class="small muted mb-0" data-i="feature6Desc">واجهة سهلة ومتوافقة مع مختلف الأجهزة.</p></div></div></div>
+   </div></section><hr>
+   <section class="card p-3 p-md-4 mt-4" id="seoContent" aria-labelledby="seoHeading">
+ <h2 class="section-title h5 mb-3" id="seoHeading" data-seo="heading">تحويل PDF إلى Word مع OCR متعدد اللغات</h2>
+ <p class="mb-2" data-seo="intro">يوفر PDF to Word PRO MAX طريقة سهلة لتحويل مستندات PDF إلى ملفات Word بصيغة DOCX، بما في ذلك ملفات PDF الممسوحة ضوئياً. يدعم التعرف الضوئي على الحروف OCR باللغات العربية والفرنسية والإنجليزية.</p>
+ <p class="mb-2" data-seo="modes">اختر وضع التحويل المرئي للحفاظ على شكل الصفحات، أو الوضع الهجين للجمع بين الصفحة الأصلية ونص OCR القابل للتحرير، أو وضع النص لاستخراج محتوى المستند.</p>
+ <p class="mb-0" data-seo="privacy">تتضمن الأدوات أيضاً دمج ملفات PDF وتقسيمها واستخراج الصفحات وحذفها وتدويرها وإعادة ترتيبها وتصديرها كصور. تتم معالجة محتوى الملفات محلياً داخل المتصفح ولا يُرفع إلى خادم التطبيق.</p>
+</section><hr>
+   <section><h5 class="about-section-title"><i class="bi bi-shield-lock text-success me-2"></i><span data-i="privacyTitle">الخصوصية وحماية البيانات</span></h5><div class="about-privacy">
+    <div class="d-flex gap-2 align-items-center mb-2"><i class="bi bi-shield-check text-success fs-4"></i><strong data-i="privacyHeading">ملفاتك تبقى على جهازك</strong></div>
+    <p class="small mb-2" data-i="privacyText">تتم معالجة ملفات PDF محلياً داخل متصفحك، ولا يتم رفع محتوى ملفاتك إلى خادم التطبيق.</p>
+    <ul class="small mb-0"><li data-i="privacy1">لا يتم تخزين ملفات PDF داخل LocalStorage.</li><li data-i="privacy2">يتم حفظ اللغة وسجل العمليات محلياً فقط.</li><li data-i="privacy3">يمكنك حذف سجل العمليات من التطبيق.</li><li data-i="privacy4">يتم تحميل المكتبات اللازمة من مصادر خارجية عبر الإنترنت.</li></ul>
+   </div></section>
+   <div class="text-center mt-4"><div class="fw-bold">PDF to Word</div><small class="muted">© 2026 LAFDAL YAHIA</small></div>
+  </div>
+  <div class="modal-footer"><button type="button" class="btn btn-primary px-4" data-bs-dismiss="modal"><i class="bi bi-check-circle me-1"></i><span data-i="closeAbout">إغلاق</span></button></div>
+ </div></div>
+</div>
+<!-- Cordova -->
+<script src="cordova.js"></script>
+<!-- AdSense is loaded only in a normal web browser; Cordova apps keep AdMob only. -->
+<script>
+(function () {
+  const isCordovaApp = !!(window.cordova || window.Capacitor);
+  const isWebBrowser = !isCordovaApp && !['file:', 'content:'].includes(window.location.protocol);
+  if (!isWebBrowser) return;
+
+  const adsense = document.createElement('script');
+  adsense.async = true;
+  adsense.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4061762022306451';
+  adsense.crossOrigin = 'anonymous';
+  adsense.dataset.adsense = 'web-only';
+  document.head.appendChild(adsense);
+})();
+</script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
+<script>if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';</script>
+<script src="https://cdn.jsdelivr.net/npm/tesseract.js@5/dist/tesseract.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/pdf-lib@1.17.1/dist/pdf-lib.min.js"></script>
+<script src="https://cdn.jsdelivr.net/npm/docx@8.5.0/build/index.umd.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/FileSaver.js/2.0.5/FileSaver.min.js"></script>
+<script>
+'use strict';
+const $=id=>document.getElementById(id);
+let selectedFiles=[];
+let isConverting=false;
+let premiumBusy = false;
+let lastSaveNotice='';
+const dict={
+ar:{
+heroTitle:'حوّل ملفات PDF إلى Word بسهولة',heroDesc:'استخراج النصوص من الملفات العادية والممسوحة ضوئياً، مع أدوات متقدمة لإدارة صفحات PDF.',convertTitle:'تحويل PDF إلى Word',dropTitle:'اسحب ملف PDF إلى هنا',dropSub:'أو اختر ملفاً من جهازك — يدعم ملفات PDF متعددة',choose:'اختيار ملف PDF',ocrLang:'لغة التعرف الضوئي OCR',layout:'طريقة الحفاظ على التنسيق',visualExact:'مطابقة الأصل (صور الصفحات)',hybridMode:'هجين: الصفحة الأصلية + نص OCR قابل للتحرير',textOnly:'نص قابل للتحرير (تنسيق تقريبي)',forceOcr:'استخدام OCR لجميع الصفحات حتى لو كان النص قابلاً للتحديد',convert:'تحويل إلى Word',clear:'إزالة الملفات',pdfTools:'أدوات PDF',pdfToolsDesc:'اختر ملفاً ثم نفّذ العملية المطلوبة. لا تُرفع ملفاتك إلى خادم التطبيق.',pdfSource:'ملف PDF للعمل عليه',pages:'أرقام الصفحات / النطاق',split:'تقسيم / استخراج',delete:'حذف الصفحات',rotate:'تدوير 90°',reorder:'ترتيب الصفحات',images:'استخراج صور الصفحات',mergeFiles:'دمج ملفات PDF:',merge:'دمج الملفات',reorderHint:'للترتيب: اكتب أرقام الصفحات بالترتيب المطلوب، مثل 3,1,2,4.',history:'آخر العمليات',noHistory:'لا توجد عمليات بعد.',clearHistory:'مسح السجل',noFile:'يرجى اختيار ملف PDF أولاً.',working:'جارٍ التحضير...',done:'اكتملت العملية بنجاح.',failed:'حدث خطأ: ',chooseFile:'اختيار ملف',selected:'ملف/ملفات محددة',page:'صفحة',processing:'جارٍ معالجة',ocr:'التعرف الضوئي OCR',extract:'استخراج النص',download:'تنزيل Word',badRange:'تحقق من أرقام الصفحات. مثال: 1-3,5',needTool:'اختر ملف PDF للعمل عليه.',emptyRange:'أدخل أرقام الصفحات أو النطاق.',toolDone:'تم إنشاء الملف وحفظه بنجاح.',savedToDownloads:'تم حفظ الملف في مجلد التنزيلات (Downloads):',browserSaved:'بدأ تنزيل الملف:',sharedFile:'تم فتح خيارات مشاركة الملف وحفظه:',savePluginMissing:'إضافة الحفظ إلى Downloads غير مثبتة. ثبّت cordova-plugin-saf-mediastore ثم أعد بناء التطبيق.',saveFailed:'تعذر حفظ الملف: ',mergeNeed:'اختر ملفين PDF على الأقل.',clearConfirm:'تم مسح الملفات.',historyCleared:'تم مسح السجل.',noText:'لم يتم العثور على نص. جرّب تفعيل OCR.',approx:'وضع النص القابل للتحرير: قد يختلف ترتيب الأعمدة والجداول والصور عن ملف PDF الأصلي.',visualNote:'تم الحفاظ على المظهر الأصلي لكل صفحة بما في ذلك الصور والجداول والأعمدة. محتوى الصفحات مُدرج كصور داخل Word وليس نصاً قابلاً للتحرير.',hybridNote:'تم إدراج كل صفحة أصلية كما هي، ثم أُضيفت صفحة نص OCR قابلة للتحرير بعدها. النص قابل للتعديل، لكن ليس فوق الصورة وفي نفس موضعها تماماً.',aboutApp:'حول التطبيق',aboutSubtitle:'أداة احترافية لتحويل وإدارة ملفات PDF',aboutTitle:'حول التطبيق',aboutDescription:'PDF to Word PRO MAX هو تطبيق متخصص في تحويل ملفات PDF إلى مستندات Word قابلة للتحرير، مع دعم OCR وأدوات متقدمة لإدارة ملفات PDF.',howTitle:'كيف يعمل التطبيق؟',step1Title:'اختيار الملف',step1Desc:'اختر ملف PDF من جهازك أو اسحبه إلى منطقة التحميل.',step2Title:'تحديد إعدادات التحويل',step2Desc:'اختر لغة OCR وطريقة الحفاظ على تنسيق المستند.',step3Title:'المعالجة والتحويل',step3Desc:'يستخرج التطبيق النصوص ويعالج صفحات PDF.',step4Title:'تنزيل النتيجة',step4Desc:'احصل على ملف Word بصيغة DOCX على جهازك.',founderTitle:'المؤسس والمطور',founderRole:'مهندس ومطور تطبيقات ومواقع',founderDesc:'تطوير حلول رقمية وأدوات تقنية لخدمة المستخدمين.',createdBy:'Created by LAFDAL YAHIA',featuresTitle:'مميزات التطبيق',feature1Title:'تحويل PDF إلى Word',feature1Desc:'إنشاء مستندات DOCX قابلة للتحرير.',feature2Title:'OCR متعدد اللغات',feature2Desc:'العربية والفرنسية والإنجليزية.',feature3Title:'الحفاظ على التنسيق',feature3Desc:'أنماط مرئية وهجينة ونصوص قابلة للتحرير.',feature4Title:'إدارة ملفات PDF',feature4Desc:'دمج وتقسيم وحذف وترتيب وتدوير الصفحات.',feature5Title:'استخراج الصور',feature5Desc:'تصدير صفحات PDF كصور PNG.',feature6Title:'سهولة الاستخدام',feature6Desc:'واجهة سهلة ومتوافقة مع مختلف الأجهزة.',privacyTitle:'الخصوصية وحماية البيانات',privacyHeading:'ملفاتك تبقى على جهازك',privacyText:'تتم معالجة ملفات PDF محلياً داخل متصفحك، ولا يتم رفع محتوى ملفاتك إلى خادم التطبيق.',privacy1:'لا يتم تخزين ملفات PDF داخل LocalStorage.',privacy2:'يتم حفظ اللغة وسجل العمليات محلياً فقط.',privacy3:'يمكنك حذف سجل العمليات من التطبيق.',privacy4:'يتم تحميل المكتبات اللازمة من مصادر خارجية عبر الإنترنت.',closeAbout:'إغلاق',premiumOcr:'OCR Premium 300 DPI — مشاهدة إعلان',premiumReady:'تم فتح معالجة OCR عالية الجودة لملف واحد.',premiumAdUnavailable:'الإعلان غير متاح حالياً. يمكنك استخدام التحويل العادي.',premiumCancelled:'لم تكتمل مشاهدة الإعلان، لم يتم فتح المكافأة.',premiumWorking:'جارٍ تنفيذ OCR بجودة 300 DPI...',premiumDone:'اكتملت معالجة OCR عالية الجودة وتم تنزيل ملف Word.',premiumRewardIntro:'شاهد الإعلان اختيارياً لفتح معالجة OCR إضافية بجودة 300 DPI لملف PDF واحد.',premiumNoFile:'اختر ملف PDF أولاً.',premiumWait:'جارٍ تجهيز الإعلان، يرجى الانتظار...',premiumFailed:'تعذر إكمال الإعلان أو المعالجة: ',splashDesc:'حوّل PDF إلى Word مع OCR',splashLoading:'جاري تجهيز التطبيق...'
+},
+fr:{
+heroTitle:'Convertissez vos PDF en Word facilement',heroDesc:'Extrayez le texte des PDF classiques ou numérisés et gérez vos pages avec des outils avancés.',convertTitle:'Convertir PDF en Word',dropTitle:'Glissez votre PDF ici',dropSub:'Ou choisissez un fichier — plusieurs PDF acceptés',choose:'Choisir un PDF',ocrLang:'Langue de reconnaissance OCR',layout:'Préservation de la mise en page',visualExact:'Identique au PDF (pages en images)',hybridMode:'Hybride : page originale + texte OCR modifiable',textOnly:'Texte modifiable (mise en page approximative)',forceOcr:'Forcer l’OCR sur toutes les pages',convert:'Convertir en Word',clear:'Retirer les fichiers',pdfTools:'Outils PDF',pdfToolsDesc:'Choisissez un PDF puis lancez une opération. Les fichiers ne sont pas envoyés à un serveur.',pdfSource:'Fichier PDF à traiter',pages:'Numéros / plage de pages',split:'Extraire / scinder',delete:'Supprimer pages',rotate:'Rotation 90°',reorder:'Réordonner',images:'Exporter pages en images',mergeFiles:'Fusionner des PDF :',merge:'Fusionner',reorderHint:'Ordre : saisissez les pages dans l’ordre souhaité, ex. 3,1,2,4.',history:'Activité récente',noHistory:'Aucune opération.',clearHistory:'Effacer l’historique',noFile:'Veuillez sélectionner un PDF.',working:'Préparation...',done:'Opération terminée.',failed:'Erreur : ',chooseFile:'Choisir un fichier',selected:'fichier(s) sélectionné(s)',page:'Page',processing:'Traitement',ocr:'Reconnaissance OCR',extract:'Extraction du texte',download:'Télécharger Word',badRange:'Vérifiez les pages. Exemple : 1-3,5',needTool:'Choisissez un PDF à traiter.',emptyRange:'Saisissez les pages ou une plage.',toolDone:'Fichier créé et enregistré.',savedToDownloads:'Fichier enregistré dans le dossier Downloads :',browserSaved:'Téléchargement lancé :',sharedFile:'Options de partage et d’enregistrement ouvertes :',savePluginMissing:'Le plugin de sauvegarde Downloads est absent. Installez cordova-plugin-saf-mediastore puis reconstruisez l’application.',saveFailed:'Impossible d’enregistrer le fichier : ',mergeNeed:'Sélectionnez au moins deux PDF.',clearConfirm:'Fichiers retirés.',historyCleared:'Historique effacé.',noText:'Aucun texte détecté. Essayez l’OCR.',approx:'Mode texte modifiable : l’ordre des colonnes, tableaux et images peut différer du PDF original.',visualNote:'L’apparence originale de chaque page est conservée. Les pages sont insérées comme images dans Word, pas comme texte modifiable.',hybridNote:'Chaque page originale est conservée, suivie d’une page de texte OCR modifiable. Le texte est éditable, mais pas superposé à l’image à sa position exacte.',aboutApp:'À propos',aboutSubtitle:'Un outil professionnel pour convertir et gérer vos PDF',aboutTitle:'À propos de l’application',aboutDescription:'PDF to Word PRO MAX permet de convertir des fichiers PDF en documents Word modifiables, avec OCR et des outils avancés de gestion PDF.',howTitle:'Comment fonctionne l’application ?',step1Title:'Choisir un fichier',step1Desc:'Sélectionnez un PDF depuis votre appareil ou glissez-le dans la zone de dépôt.',step2Title:'Configurer la conversion',step2Desc:'Choisissez la langue OCR et le mode de préservation de la mise en page.',step3Title:'Traitement et conversion',step3Desc:'L’application extrait le texte et traite les pages PDF.',step4Title:'Télécharger le résultat',step4Desc:'Récupérez votre document Word au format DOCX.',founderTitle:'Fondateur et développeur',founderRole:'Ingénieur et développeur d’applications et de sites web',founderDesc:'Création de solutions numériques et d’outils techniques.',createdBy:'Created by LAFDAL YAHIA',featuresTitle:'Fonctionnalités',feature1Title:'Conversion PDF vers Word',feature1Desc:'Création de documents DOCX modifiables.',feature2Title:'OCR multilingue',feature2Desc:'Arabe, français et anglais.',feature3Title:'Préservation de la mise en page',feature3Desc:'Modes visuel, hybride et texte modifiable.',feature4Title:'Gestion des PDF',feature4Desc:'Fusionner, extraire, supprimer, réorganiser et pivoter les pages.',feature5Title:'Extraction des images',feature5Desc:'Exporter les pages PDF en images PNG.',feature6Title:'Facile à utiliser',feature6Desc:'Interface intuitive et compatible avec différents appareils.',privacyTitle:'Confidentialité et protection des données',privacyHeading:'Vos fichiers restent sur votre appareil',privacyText:'Les fichiers PDF sont traités localement dans votre navigateur. Leur contenu n’est pas envoyé au serveur de l’application.',privacy1:'Les fichiers PDF ne sont pas stockés dans LocalStorage.',privacy2:'La langue et l’historique sont enregistrés localement uniquement.',privacy3:'Vous pouvez supprimer l’historique depuis l’application.',privacy4:'Les bibliothèques nécessaires sont chargées depuis des sources externes via Internet.',closeAbout:'Fermer',premiumOcr:'OCR Premium 300 DPI — Voir une publicité',premiumReady:'Le traitement OCR haute qualité est débloqué pour un fichier.',premiumAdUnavailable:'Publicité indisponible. Vous pouvez utiliser la conversion normale.',premiumCancelled:'La publicité n’a pas été complétée. La récompense n’a pas été accordée.',premiumWorking:'Traitement OCR en qualité 300 DPI...',premiumDone:'Traitement OCR terminé. Le document Word a été téléchargé.',premiumRewardIntro:'Regardez volontairement une publicité pour débloquer un traitement OCR supplémentaire à 300 DPI pour un PDF.',premiumNoFile:'Veuillez d’abord choisir un PDF.',premiumWait:'Préparation de la publicité, veuillez patienter...',premiumFailed:'Impossible de terminer la publicité ou le traitement : ',splashDesc:'Convertir PDF en Word avec OCR',splashLoading:'Préparation de l’application...'
+},
+en:{
+heroTitle:'Convert PDF files to Word easily',heroDesc:'Extract text from regular and scanned PDFs, with advanced tools to manage PDF pages.',convertTitle:'Convert PDF to Word',dropTitle:'Drop your PDF here',dropSub:'Or choose files from your device — multiple PDFs supported',choose:'Choose PDF files',ocrLang:'OCR recognition language',layout:'Layout preservation',visualExact:'Match original (page images)',hybridMode:'Hybrid: original page + editable OCR text',textOnly:'Editable text (approximate layout)',forceOcr:'Run OCR on every page, even selectable text',convert:'Convert to Word',clear:'Remove files',pdfTools:'PDF Tools',pdfToolsDesc:'Choose a PDF and run an operation. Files are not uploaded to an application server.',pdfSource:'PDF file to process',pages:'Page numbers / range',split:'Extract / split',delete:'Delete pages',rotate:'Rotate 90°',reorder:'Reorder pages',images:'Export page images',mergeFiles:'Merge PDF files:',merge:'Merge files',reorderHint:'For reordering, enter pages in desired order, e.g. 3,1,2,4.',history:'Recent activity',noHistory:'No operations yet.',clearHistory:'Clear history',noFile:'Please select a PDF first.',working:'Preparing...',done:'Operation completed successfully.',failed:'Error: ',chooseFile:'Choose a file',selected:'file(s) selected',page:'Page',processing:'Processing',ocr:'OCR recognition',extract:'Extracting text',download:'Download Word',badRange:'Check page numbers. Example: 1-3,5',needTool:'Choose a PDF to process.',emptyRange:'Enter page numbers or a range.',toolDone:'File created and saved successfully.',savedToDownloads:'File saved in the Downloads folder:',browserSaved:'Download started:',sharedFile:'File sharing and save options opened:',savePluginMissing:'The Downloads save plugin is missing. Install cordova-plugin-saf-mediastore and rebuild the app.',saveFailed:'Could not save the file: ',mergeNeed:'Select at least two PDF files.',clearConfirm:'Files removed.',historyCleared:'History cleared.',noText:'No text found. Try enabling OCR.',approx:'Editable text mode: column, table and image placement may differ from the original PDF.',visualNote:'The original appearance of every page is preserved. Pages are embedded as images in Word, not editable text.',hybridNote:'Each original page is preserved, followed by an editable OCR text page. Text can be edited but is not overlaid at its exact original position.',aboutApp:'About',aboutSubtitle:'A professional tool to convert and manage PDF files',aboutTitle:'About the application',aboutDescription:'PDF to Word PRO MAX converts PDF files into editable Word documents with OCR support and advanced PDF management tools.',howTitle:'How does it work?',step1Title:'Select a file',step1Desc:'Choose a PDF from your device or drag it into the upload area.',step2Title:'Configure conversion',step2Desc:'Choose the OCR language and layout preservation mode.',step3Title:'Processing and conversion',step3Desc:'The application extracts text and processes PDF pages.',step4Title:'Download the result',step4Desc:'Get your Word document in DOCX format.',founderTitle:'Founder and developer',founderRole:'Engineer and applications and websites developer',founderDesc:'Building digital solutions and useful technical tools.',createdBy:'Created by LAFDAL YAHIA',featuresTitle:'Application features',feature1Title:'PDF to Word conversion',feature1Desc:'Create editable DOCX documents.',feature2Title:'Multilingual OCR',feature2Desc:'Arabic, French and English.',feature3Title:'Layout preservation',feature3Desc:'Visual, hybrid and editable text modes.',feature4Title:'PDF management',feature4Desc:'Merge, split, delete, reorder and rotate pages.',feature5Title:'Image extraction',feature5Desc:'Export PDF pages as PNG images.',feature6Title:'Easy to use',feature6Desc:'Intuitive interface compatible with different devices.',privacyTitle:'Privacy and data protection',privacyHeading:'Your files stay on your device',privacyText:'PDF files are processed locally in your browser. Their contents are not uploaded to the application server.',privacy1:'PDF files are not stored in LocalStorage.',privacy2:'Language and operation history are stored locally only.',privacy3:'You can clear the operation history from the application.',privacy4:'Required libraries are loaded from external sources over the Internet.',closeAbout:'Close',premiumOcr:'OCR Premium 300 DPI — Watch an ad',premiumReady:'High-quality OCR unlocked for one file.',premiumAdUnavailable:'Ad unavailable. You can still use normal conversion.',premiumCancelled:'The ad was not completed. No reward was granted.',premiumWorking:'Running OCR at 300 DPI...',premiumDone:'High-quality OCR completed. Your Word file was downloaded.',premiumRewardIntro:'Optionally watch an ad to unlock one additional 300 DPI OCR process for one PDF.',premiumNoFile:'Please select a PDF first.',premiumWait:'Preparing the ad, please wait...',premiumFailed:'Could not complete the ad or processing: ',splashDesc:'Convert PDF to Word with OCR',splashLoading:'Preparing application...'
+}};
+
+let lang=localStorage.getItem('pdfwm_lang')||'ar';
+if(!dict[lang])lang='ar';
+const t=k=>(dict[lang]&&dict[lang][k])||dict.ar[k]||k;
+
+const seoContent={
+ ar:{title:'PDF to Word PRO MAX | تحويل PDF إلى Word مع OCR',description:'حوّل ملفات PDF إلى Word بصيغة DOCX مع OCR للعربية والفرنسية والإنجليزية. أدوات لدمج وتقسيم وترتيب وتدوير صفحات PDF، مع معالجة الملفات محلياً على جهازك.',heading:'تحويل PDF إلى Word مع OCR متعدد اللغات',intro:'يوفر PDF to Word PRO MAX طريقة سهلة لتحويل مستندات PDF إلى ملفات Word بصيغة DOCX، بما في ذلك ملفات PDF الممسوحة ضوئياً. يدعم التعرف الضوئي على الحروف OCR باللغات العربية والفرنسية والإنجليزية.',modes:'اختر وضع التحويل المرئي للحفاظ على شكل الصفحات، أو الوضع الهجين للجمع بين الصفحة الأصلية ونص OCR القابل للتحرير، أو وضع النص لاستخراج محتوى المستند.',privacy:'تتضمن الأدوات أيضاً دمج ملفات PDF وتقسيمها واستخراج الصفحات وحذفها وتدويرها وإعادة ترتيبها وتصديرها كصور. تتم معالجة محتوى الملفات محلياً داخل المتصفح ولا يُرفع إلى خادم التطبيق.',by:'Created by LAFDAL YAHIA'},
+ fr:{title:'PDF to Word PRO MAX | Convertir PDF en Word avec OCR',description:'Convertissez vos PDF en documents Word DOCX avec OCR en arabe, français et anglais. Fusionnez, divisez, réorganisez et faites pivoter les pages PDF. Traitement local dans le navigateur.',heading:'Convertir un PDF en Word avec OCR multilingue',intro:'PDF to Word PRO MAX vous aide à convertir vos documents PDF en fichiers Word DOCX, y compris les PDF numérisés. La reconnaissance optique de caractères OCR prend en charge l’arabe, le français et l’anglais.',modes:'Choisissez le mode visuel pour préserver l’apparence des pages, le mode hybride pour associer les pages originales au texte OCR modifiable, ou le mode texte pour extraire le contenu.',privacy:'Les outils permettent également de fusionner, diviser, extraire, supprimer, faire pivoter et réorganiser les pages PDF, ainsi que de les exporter en images. Le contenu des fichiers est traité localement dans le navigateur et n’est pas envoyé au serveur de l’application.',by:'Créé par LAFDAL YAHIA'},
+ en:{title:'PDF to Word ',description:'Convert PDF files to Word DOCX with Arabic, French and English OCR. Merge, split, reorder and rotate PDF pages, with local browser-based file processing.',heading:'Convert PDF to Word with multilingual OCR',intro:'PDF to Word PRO MAX helps convert PDF documents into Word DOCX files, including scanned PDFs. Its optical character recognition (OCR) supports Arabic, French and English.',modes:'Choose visual mode to preserve page appearance, hybrid mode to combine original pages with editable OCR text, or text mode to extract document content.',privacy:'PDF tools also let you merge, split, extract, delete, rotate and reorder pages, and export pages as images. File content is processed locally in your browser and is not uploaded to the application server.',by:'Created by LAFDAL YAHIA'}
+};
+function updateSeoLanguage(){
+ const data=seoContent[lang]||seoContent.ar;
+ document.title=data.title;
+ const description=document.querySelector('meta[name="description"]');
+ if(description)description.content=data.description;
+ document.querySelectorAll('[data-seo]').forEach(el=>{const key=el.dataset.seo;if(data[key])el.textContent=data[key];});
+}
+function applyLang(){
+ document.documentElement.lang=lang;
+ document.documentElement.dir=lang==='ar'?'rtl':'ltr';
+ $('language').value=lang;
+ updateSeoLanguage();
+ document.querySelectorAll('[data-i]').forEach(el=>{
+  const key=el.dataset.i;
+  if(t(key)!==key)el.textContent=t(key);
+ });
+ renderHistory();
+}
+$('language').addEventListener('change',e=>{
+ lang=e.target.value;localStorage.setItem('pdfwm_lang',lang);applyLang();
+});
+
+function escapeHtml(s){return String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));}
+function showMsg(id,msg,type='info'){
+ const el=$(id);if(!el)return;
+ el.innerHTML=`<div class="alert alert-${type} py-2 mb-0">${escapeHtml(msg)}</div>`;
+}
+function setProgress(p,label){
+ $('progressWrap').classList.remove('hidden');
+ $('progressBar').style.width=Math.max(0,Math.min(100,p))+'%';
+ $('progressPct').textContent=Math.round(p)+'%';
+ $('progressLabel').textContent=label;
+}
+function addHistory(s){
+ try{
+  const a=JSON.parse(localStorage.getItem('pdfwm_history')||'[]');
+  a.unshift({s,at:new Date().toLocaleString()});
+  localStorage.setItem('pdfwm_history',JSON.stringify(a.slice(0,8)));
+  renderHistory();
+ }catch(e){console.warn('History storage unavailable',e);}
+}
+function renderHistory(){
+ const el=$('history');if(!el)return;
+ let a=[];try{a=JSON.parse(localStorage.getItem('pdfwm_history')||'[]');}catch(e){}
+ el.innerHTML=a.length?a.map(x=>`<div class="border-bottom py-2"><div>${escapeHtml(x.s)}</div><small class="muted">${escapeHtml(x.at)}</small></div>`).join(''):`<span>${t('noHistory')}</span>`;
+}
+$('clearHistory').onclick=()=>{
+ localStorage.removeItem('pdfwm_history');renderHistory();
+};
+
+/* =========================
+   ADMOB — CONFIGURATION
+   Keep these ad unit IDs unchanged.
+   Initialize only after the consent flow is completed.
+========================= */
+const ADS={
+ banner:'ca-app-pub-4061762022306451/1098328700',
+ interstitial:'ca-app-pub-4061762022306451/7530653928',
+ rewarded:'ca-app-pub-4061762022306451/5831780637'
+};
+const INTERSTITIAL_EVERY=3;
+const INTERSTITIAL_COOLDOWN=180000;
+const REWARDED_TIMEOUT=180000;
+let bannerAd=null,interstitialAd=null,rewardedAd=null;
+let rewardedReady=false,adMobInitializing=false;
+let successfulConversions=0,lastInterstitialTime=0;
+let rewardSession=null;
+let interstitialBusy=false;
+let adMobStarted = false;
+let interstitialReady = false;
+function premiumMessage(key,type='info',detail=''){
+ const el=$('premiumMessage');if(!el)return;
+ const cls=type==='success'?'success':type==='danger'?'danger':type==='warning'?'warning':'secondary';
+ el.className='small mt-2 text-'+cls;
+ el.textContent=t(key)+(detail?String(detail):'');
+}
+function setRewardButtonState(){
+ $('premiumOcrBtn').disabled=!rewardedReady||premiumBusy||isConverting||!selectedFiles.length;
+}
+function onceEvent(ad,event,handler){
+ // AdMob Plus event emitter returns an unsubscribe function in some builds.
+ // Persistent listeners are registered once during initialization below.
+ ad.on(event,handler);
+}
+
+async function initAdMob() {
+  if (adMobInitializing || adMobStarted) return;
+  if (!window.cordova || !window.admob) {
+    console.warn('[AdMob] Cordova or plugin unavailable');
+    return;
+  }
+
+  adMobInitializing = true;
+
+  try {
+    if (typeof window.admob.start !== 'function') {
+      throw new Error('AdMob plugin API unavailable');
+    }
+
+    await window.admob.start();
+
+    adMobStarted = true;
+    console.log('[AdMob] SDK started successfully');
+
+    // BANNER
+    bannerAd = new admob.BannerAd({
+      adUnitId: ADS.banner,
+      position: 'bottom'
+    });
+
+    bannerAd.on('load', () => {
+      console.log('[AdMob] Banner loaded');
+    });
+
+    bannerAd.on('loadfail', error => {
+      console.error('[AdMob] Banner load failed:', error);
+    });
+
+    bannerAd.on('showfail', error => {
+      console.error('[AdMob] Banner show failed:', error);
+    });
+
+    try {
+      await bannerAd.show();
+      console.log('[AdMob] Banner show requested');
+    } catch (error) {
+      console.error('[AdMob] Banner show error:', error);
+    }
+
+    // INTERSTITIAL
+    interstitialAd = new admob.InterstitialAd({
+      adUnitId: ADS.interstitial
+    });
+
+    interstitialAd.on('load', () => {
+      console.log('[AdMob] Interstitial loaded');
+    });
+
+    interstitialAd.on('loadfail', error => {
+      console.error('[AdMob] Interstitial load failed:', error);
+    });
+
+    interstitialAd.on('showfail', error => {
+      interstitialBusy = false;
+      console.error('[AdMob] Interstitial show failed:', error);
+    });
+
+    interstitialAd.on('dismiss', () => {
+      interstitialBusy = false;
+      reloadInterstitial();
+    });
+
+    try {
+      await interstitialAd.load();
+    } catch (error) {
+      console.error('[AdMob] Initial Interstitial load error:', error);
+    }
+
+    // REWARDED
+    rewardedAd = new admob.RewardedAd({
+      adUnitId: ADS.rewarded
+    });
+
+    rewardedAd.on('load', () => {
+      rewardedReady = true;
+      console.log('[AdMob] Rewarded loaded successfully');
+      setRewardButtonState();
+    });
+
+    rewardedAd.on('loadfail', error => {
+      rewardedReady = false;
+      setRewardButtonState();
+
+      console.error('[AdMob] Rewarded load failed:', error);
+
+      if (rewardSession && !rewardSession.settled) {
+        finishRewardSession(false, 'loadfail');
+      }
+    });
+
+    rewardedAd.on('reward', reward => {
+      console.log('[AdMob] Reward earned:', reward);
+
+      if (rewardSession && !rewardSession.settled) {
+        rewardSession.earned = true;
+        rewardSession.reward = reward;
+      }
+    });
+
+    rewardedAd.on('dismiss', () => {
+      rewardedReady = false;
+      setRewardButtonState();
+
+      if (rewardSession && !rewardSession.settled) {
+        finishRewardSession(rewardSession.earned, 'dismiss');
+      }
+
+      reloadRewarded();
+    });
+
+    rewardedAd.on('showfail', error => {
+      rewardedReady = false;
+      setRewardButtonState();
+
+      console.error('[AdMob] Rewarded show failed:', error);
+
+      if (rewardSession && !rewardSession.settled) {
+        finishRewardSession(false, 'showfail', error);
+      }
+
+      reloadRewarded();
+    });
+
+    try {
+      await rewardedAd.load();
+    } catch (error) {
+      rewardedReady = false;
+      console.error('[AdMob] Initial Rewarded load error:', error);
+    }
+
+  } catch (error) {
+    console.error('[AdMob] Initialization failed:', error);
+    adMobStarted = false;
+    premiumMessage('premiumAdUnavailable', 'warning');
+
+  } finally {
+    adMobInitializing = false;
+    setRewardButtonState();
+  }
+}
+
+function finishRewardSession(earned,reason,error){
+ if(!rewardSession||rewardSession.settled)return;
+ rewardSession.settled=true;
+ clearTimeout(rewardSession.timer);
+ const resolve=rewardSession.resolve;
+ rewardSession=null;
+ resolve({earned:!!earned,reason,error});
+}
+async function reloadRewarded(){
+if(!adMobStarted||!rewardedAd)return;
+ rewardedReady=false;setRewardButtonState();
+ try{await rewardedAd.load();}
+ catch(e){console.warn('Rewarded reload failed',e);rewardedReady=false;setRewardButtonState();}
+}
+async function reloadInterstitial(){
+if(!adMobStarted||!interstitialAd)return;
+ try{await interstitialAd.load();}
+ catch(e){console.warn('Interstitial reload failed',e);}
+}
+async function maybeShowInterstitial() {
+  if (
+    !adMobStarted ||
+    !interstitialAd ||
+    interstitialBusy ||
+    isConverting ||
+    premiumBusy ||
+    successfulConversions < INTERSTITIAL_EVERY
+  ) return;
+
+  if (Date.now() - lastInterstitialTime < INTERSTITIAL_COOLDOWN) {
+    return;
+  }
+
+  // حجز العرض قبل أي await لمنع الاستدعاء المتزامن
+  interstitialBusy = true;
+
+  try {
+    const loaded = await interstitialAd.isLoaded();
+
+    if (!loaded) {
+      console.log('[AdMob] Interstitial not loaded yet');
+      interstitialBusy = false;
+      await reloadInterstitial();
+      return;
+    }
+
+    await interstitialAd.show();
+
+    successfulConversions = 0;
+    lastInterstitialTime = Date.now();
+
+  } catch (error) {
+    interstitialBusy = false;
+    console.error('[AdMob] Interstitial display error:', error);
+    await reloadInterstitial();
+  }
+}
+function registerSuccessfulOperation(){
+ successfulConversions++;
+ maybeShowInterstitial();
+}
+
+/* =========================
+   FILE SELECTION
+========================= */
+function updateFiles(){
+ $('fileList').innerHTML=selectedFiles.map((f,i)=>`
+  <div class="page-chip d-flex justify-content-between align-items-center mb-2">
+   <span class="text-truncate"><i class="bi bi-file-pdf text-danger me-2"></i>${escapeHtml(f.name)} <small class="muted">(${(f.size/1024/1024).toFixed(2)} MB)</small></span>
+   <button class="btn btn-sm btn-link text-danger" type="button" data-remove-file="${i}" aria-label="Remove file"><i class="bi bi-x-lg"></i></button>
+  </div>`).join('');
+ $('convertBtn').disabled=!selectedFiles.length||isConverting;
+ $('clearBtn').disabled=!selectedFiles.length||isConverting;
+ setRewardButtonState();
+}
+$('fileList').addEventListener('click',e=>{
+ const btn=e.target.closest('[data-remove-file]');if(!btn)return;
+ selectedFiles.splice(Number(btn.dataset.removeFile),1);updateFiles();
+});
+function addFiles(files){
+ for(const f of files){
+  if(f.type==='application/pdf'||f.name.toLowerCase().endsWith('.pdf')){
+   if(!selectedFiles.some(x=>x.name===f.name&&x.size===f.size))selectedFiles.push(f);
+  }
+ }
+ updateFiles();
+}
+$('chooseBtn').addEventListener('click',e=>{e.preventDefault();e.stopPropagation();$('pdfInput').click();});
+$('dropzone').addEventListener('click',e=>{
+ if(e.target.closest('button'))return;
+ $('pdfInput').click();
+});
+$('pdfInput').addEventListener('change',e=>{addFiles(e.target.files);e.target.value='';});
+$('dropzone').addEventListener('dragover',e=>{e.preventDefault();$('dropzone').classList.add('drag');});
+$('dropzone').addEventListener('dragleave',()=>$('dropzone').classList.remove('drag'));
+$('dropzone').addEventListener('drop',e=>{e.preventDefault();$('dropzone').classList.remove('drag');addFiles(e.dataTransfer.files);});
+$('clearBtn').onclick=()=>{
+ if(isConverting)return;
+ selectedFiles=[];updateFiles();$('progressWrap').classList.add('hidden');$('message').innerHTML='';$('premiumMessage').textContent='';
+};
+
+/* =========================
+   PDF TEXT + OCR
+========================= */
+function groupLines(items){
+ const lines=[];
+ for(const it of items){
+  const y=it.transform[5],x=it.transform[4],str=it.str;
+  if(!str.trim())continue;
+  let line=lines.find(l=>Math.abs(l.y-y)<3);
+  if(!line)lines.push(line={y,parts:[]});
+  line.parts.push({x,str});
+ }
+ lines.sort((a,b)=>b.y-a.y);
+ return lines.map(l=>l.parts.sort((a,b)=>a.x-b.x).map(p=>p.str).join(' ').replace(/\s+/g,' ').trim()).filter(Boolean);
+}
+async function ocrPage(page,worker,scale=1.7){
+ const base=page.getViewport({scale:1});
+ const maxPixels=16000000;
+ let safeScale=Math.min(scale,Math.sqrt(maxPixels/(base.width*base.height)));
+ safeScale=Math.max(.8,safeScale);
+ const vp=page.getViewport({scale:safeScale});
+ const c=document.createElement('canvas');
+ c.width=Math.ceil(vp.width);c.height=Math.ceil(vp.height);
+ const ctx=c.getContext('2d',{willReadFrequently:true});
+ if(!ctx)throw new Error('Canvas context is unavailable');
+ try{
+  await page.render({canvasContext:ctx,viewport:vp}).promise;
+  const res=await worker.recognize(c);
+  return res.data.text.split(/\n+/).map(x=>x.trim()).filter(Boolean);
+ }finally{
+  c.width=1;c.height=1;
+ }
+}
+async function convertOne(file,index,total,ocrScale=1.7,forceAll=false){
+ const bytes=await file.arrayBuffer();
+ const pdf=await pdfjsLib.getDocument({data:bytes}).promise;
+ const blocks=[];
+ let worker=null;
+ try{
+  const force=$('forceOcr').checked;
+  for(let n=1;n<=pdf.numPages;n++){
+   setProgress(((index+(n-1)/pdf.numPages)/total)*90,`${t('processing')} ${file.name} — ${t('page')} ${n}/${pdf.numPages}`);
+   const page=await pdf.getPage(n);
+   const content=await page.getTextContent();
+   let lines=groupLines(content.items);
+   if((forceAll||force||lines.join('').length<20)&&$('ocrLangSelect').value){
+    if(!worker){
+     worker=await Tesseract.createWorker($('ocrLangSelect').value,1,{
+      logger:m=>{if(m.status==='recognizing text')$('log').textContent=`${t('ocr')}: ${Math.round(m.progress*100)}%`;}
+     });
+    }
+    lines=await ocrPage(page,worker,ocrScale);
+   }
+   blocks.push({page:n,lines:lines.length?lines:['']});
+  }
+  return blocks;
+ }finally{
+  if(worker){try{await worker.terminate();}catch(e){console.warn('OCR worker cleanup failed',e);}}
+  try{await pdf.destroy();}catch(e){}
+ }
+}
+
+/* =========================
+   CROSS-PLATFORM FILE SAVING
+   Android Cordova: MediaStore -> public Downloads folder.
+   Browser: FileSaver download.
+   iOS Cordova: native share sheet when supported.
+========================= */
+function blobToBase64(blob){
+ return new Promise((resolve,reject)=>{
+  const reader=new FileReader();
+  reader.onerror=()=>reject(reader.error||new Error('Unable to read generated file'));
+  reader.onload=()=>{
+   const result=String(reader.result||'');
+   const comma=result.indexOf(',');
+   if(comma<0)return reject(new Error('Invalid file encoding'));
+   resolve(result.slice(comma+1));
+  };
+  reader.readAsDataURL(blob);
+ });
+}
+
+async function saveOutput(blob, filename) {
+  if (!(blob instanceof Blob) || blob.size === 0) {
+    throw new Error('Invalid or empty generated file');
+  }
+
+  // ANDROID
+  if (window.cordova && cordova.platformId === 'android') {
+    const mediaStore = cordova.plugins?.safMediastore;
+
+    if (!mediaStore || typeof mediaStore.writeFile !== 'function') {
+      throw new Error('SafMediastore.writeFile is unavailable');
+    }
+
+    if (typeof mediaStore.readFile !== 'function') {
+      throw new Error('SafMediastore.readFile is unavailable');
+    }
+
+    // Convert the generated document to Base64
+    const base64 = await blobToBase64(blob);
+
+    console.log('[SAVE] Filename:', filename);
+    console.log('[SAVE] Original size:', blob.size);
+
+    // Save directly to the default Downloads folder
+    // Do not specify folder: the plugin uses Downloads by default.
+    console.log('[SAVE TEST] Calling SafMediastore.writeFile now');
+    const uri = await mediaStore.writeFile({
+      data: base64,
+      filename: filename
+    });
+
+    console.log('[SAVE] Returned URI:', uri);
+
+    if (
+  !uri ||
+  typeof uri !== 'string' ||
+  (!uri.startsWith('content://') && !uri.startsWith('file://'))
+) {
+  throw new Error('Invalid file URI returned by MediaStore: ' + uri);
+}
+
+    // Read the saved file back to verify that it really exists
+    const savedData = await mediaStore.readFile(uri);
+
+    if (!savedData) {
+      throw new Error('Could not verify the saved file');
+    }
+
+    const savedSize = savedData.byteLength !== undefined
+      ? savedData.byteLength
+      : savedData.length;
+
+    console.log('[SAVE] Saved size:', savedSize);
+
+    if (savedSize !== blob.size) {
+      throw new Error(
+        'File verification failed. Expected: ' +
+        blob.size + ' bytes, received: ' + savedSize
+      );
+    }
+
+    lastSaveNotice = t('savedToDownloads') + ' ' + filename;
+
+    console.log('[SAVE] SUCCESS:', uri);
+
+    return lastSaveNotice;
+  }
+
+  // iOS
+  if (window.cordova && cordova.platformId === 'ios') {
+    if (typeof navigator.share === 'function' && typeof File === 'function') {
+      const file = new File([blob], filename, {
+        type: blob.type || 'application/octet-stream'
+      });
+
+      await navigator.share({
+        files: [file],
+        title: filename
+      });
+
+      lastSaveNotice = t('sharedFile') + ' ' + filename;
+      return lastSaveNotice;
+    }
+
+    throw new Error('The iOS share sheet is unavailable');
+  }
+
+  // Browser
+  if (typeof window.saveAs !== 'function') {
+    throw new Error('FileSaver library is unavailable');
+  }
+
+  window.saveAs(blob, filename);
+
+  lastSaveNotice = t('browserSaved') + ' ' + filename;
+  return lastSaveNotice;
+}
+
+
+/* =========================
+   PREMIUM OCR — REWARDED
+========================= */
+async function runPremiumOCR(file){
+ if(premiumBusy||isConverting)return;
+ premiumBusy=true;setRewardButtonState();
+ try{
+  premiumMessage('premiumWorking');
+  const blocks=await convertOne(file,0,1,300/72,true);
+  const {Document,Packer,Paragraph,TextRun,HeadingLevel}=docx;
+  const children=[new Paragraph({text:file.name,heading:HeadingLevel.HEADING_1})];
+  blocks.forEach((page,index)=>{
+   children.push(new Paragraph({text:`Page ${page.page}`,heading:HeadingLevel.HEADING_2}));
+   page.lines.forEach(line=>{
+    if(line)children.push(new Paragraph({children:[new TextRun({text:line,rightToLeft:/[\u0600-\u06FF]/.test(line)})],spacing:{after:100}}));
+   });
+   if(index!==blocks.length-1)children.push(new Paragraph({text:''}));
+  });
+  const out=new Document({sections:[{children}]});
+  const blob=await Packer.toBlob(out);
+  const name=file.name.replace(/\.pdf$/i,'')+'_OCR_300DPI.docx';
+  const savedNotice=await saveOutput(blob,name);
+  setProgress(100,t('done'));
+  addHistory('Premium OCR 300 DPI: '+name);
+  premiumMessage('premiumDone','success',' — '+savedNotice);
+  registerSuccessfulOperation();
+ }catch(e){
+  console.error('Premium OCR error:',e);
+  premiumMessage('premiumFailed','danger',e&&e.message?e.message:String(e));
+ }finally{
+  premiumBusy=false;setRewardButtonState();
+  maybeShowInterstitial();
+ }
+}
+$('premiumOcrBtn').addEventListener('click',async()=>{
+ if(!selectedFiles.length){premiumMessage('premiumNoFile','warning');return;}
+ if(premiumBusy||isConverting)return;
+ if(!window.cordova||!rewardedAd||!rewardedReady){
+  premiumMessage('premiumAdUnavailable','warning');return;
+ }
+ const file=selectedFiles[0];
+ if(!confirm(t('premiumRewardIntro')))return;
+
+ // Create the session and its timeout BEFORE show(), because events can arrive quickly.
+ const resultPromise=new Promise(resolve=>{
+  rewardSession={
+   earned:false,settled:false,resolve,
+   timer:setTimeout(()=>finishRewardSession(false,'timeout'),REWARDED_TIMEOUT)
+  };
+ });
+ $('premiumOcrBtn').disabled=true;
+ premiumMessage('premiumWait');
+ try{
+  await rewardedAd.show();
+  const result=await resultPromise;
+  if(result.earned){
+   premiumMessage('premiumReady','success');
+   await runPremiumOCR(file);
+  }else{
+   premiumMessage(result.reason==='timeout'?'premiumCancelled':'premiumCancelled','warning');
+  }
+ }catch(e){
+  console.error('Rewarded ad error:',e);
+  if(rewardSession)finishRewardSession(false,'exception',e);
+  premiumMessage('premiumAdUnavailable','warning');
+ }finally{
+  setRewardButtonState();
+ }
+});
+
+/* =========================
+   PDF PAGE RENDERING
+========================= */
+async function renderPdfPagesAsImages(file,fileIndex,totalFiles){
+ const data=await file.arrayBuffer();
+ const pdf=await pdfjsLib.getDocument({data}).promise;
+ const rendered=[];
+ try{
+  for(let n=1;n<=pdf.numPages;n++){
+   setProgress(((fileIndex+(n-1)/pdf.numPages)/totalFiles)*88,`${t('processing')} ${file.name} — ${t('page')} ${n}/${pdf.numPages}`);
+   const page=await pdf.getPage(n);
+   const base=page.getViewport({scale:1});
+   const maxPixels=12000000;
+   let scale=Math.min(1.7,Math.sqrt(maxPixels/(base.width*base.height)));
+   scale=Math.max(.7,scale);
+   const viewport=page.getViewport({scale});
+   const canvas=document.createElement('canvas');
+   canvas.width=Math.ceil(viewport.width);canvas.height=Math.ceil(viewport.height);
+   const ctx=canvas.getContext('2d',{alpha:false});
+   if(!ctx)throw new Error('Canvas context is unavailable');
+   ctx.fillStyle='#ffffff';ctx.fillRect(0,0,canvas.width,canvas.height);
+   await page.render({canvasContext:ctx,viewport}).promise;
+   const blob=await new Promise((resolve,reject)=>canvas.toBlob(b=>b?resolve(b):reject(new Error('Could not render PDF page')),'image/jpeg',.94));
+   rendered.push({bytes:new Uint8Array(await blob.arrayBuffer()),width:base.width,height:base.height});
+   canvas.width=canvas.height=1;
+  }
+  return rendered;
+ }finally{try{await pdf.destroy();}catch(e){}}
+}
+
+/* =========================
+   WORD CONVERSION MODES
+========================= */
+$('convertBtn').onclick=async()=>{
+ if(!selectedFiles.length||isConverting)return;
+ if(!window.pdfjsLib||!window.docx||(!window.cordova&&typeof window.saveAs!=='function')){showMsg('message','Required conversion libraries could not be loaded. Check your Internet connection.','danger');return;}
+ isConverting=true;updateFiles();$('convertBtn').disabled=true;
+ $('message').innerHTML='';$('log').textContent='';
+ const mode=$('layoutMode').value,visual=mode==='visual',hybrid=mode==='hybrid';
+ try{
+  const {Document,Packer,Paragraph,TextRun,HeadingLevel,PageBreak,ImageRun}=docx;
+  const children=[];
+  if(hybrid){
+   for(let i=0;i<selectedFiles.length;i++){
+    const file=selectedFiles[i];
+    const rendered=await renderPdfPagesAsImages(file,i,selectedFiles.length);
+    const textPages=await convertOne(file,i,selectedFiles.length);
+    for(let pi=0;pi<rendered.length;pi++){
+     const pg=rendered[pi];
+     const maxW=745,maxH=1075,ratio=Math.min(maxW/pg.width,maxH/pg.height);
+     const w=Math.max(1,Math.round(pg.width*ratio)),h=Math.max(1,Math.round(pg.height*ratio));
+     children.push(new Paragraph({children:[new ImageRun({data:pg.bytes,transformation:{width:w,height:h}})],spacing:{before:0,after:0},alignment:docx.AlignmentType.CENTER}));
+     children.push(new Paragraph({children:[new PageBreak()],spacing:{before:0,after:0}}));
+     children.push(new Paragraph({text:`${file.name} — Page ${pi+1} — Editable OCR text`,heading:HeadingLevel.HEADING_2}));
+     const lines=(textPages[pi]&&textPages[pi].lines)||[];
+     if(lines.some(Boolean)){
+      lines.filter(Boolean).forEach(line=>children.push(new Paragraph({children:[new TextRun({text:line,rightToLeft:/[\u0600-\u06FF]/.test(line)})],spacing:{after:100}})));
+     }else children.push(new Paragraph({text:'No text detected on this page. Try another OCR language or a clearer scan.'}));
+     if(pi!==rendered.length-1||i!==selectedFiles.length-1)children.push(new Paragraph({children:[new PageBreak()],spacing:{before:0,after:0}}));
+    }
+   }
+   setProgress(94,t('working'));
+   const out=new Document({sections:[{properties:{page:{size:{width:11906,height:16838},margin:{top:360,right:360,bottom:360,left:360}}},children}]});
+   const blob=await Packer.toBlob(out);
+   const name=selectedFiles.length===1?selectedFiles[0].name.replace(/\.pdf$/i,'')+'_Hybrid_Editable.docx':'PDF_Converted_Hybrid_Editable.docx';
+   const savedNotice=await saveOutput(blob,name);setProgress(100,t('done'));showMsg('message',t('hybridNote')+'\n'+savedNotice,'success');addHistory('DOCX hybrid: '+name);registerSuccessfulOperation();
+  }else if(visual){
+   for(let i=0;i<selectedFiles.length;i++){
+    const pages=await renderPdfPagesAsImages(selectedFiles[i],i,selectedFiles.length);
+    for(let pi=0;pi<pages.length;pi++){
+     const pg=pages[pi],maxW=745,maxH=1075,ratio=Math.min(maxW/pg.width,maxH/pg.height);
+     const w=Math.max(1,Math.round(pg.width*ratio)),h=Math.max(1,Math.round(pg.height*ratio));
+     children.push(new Paragraph({children:[new ImageRun({data:pg.bytes,transformation:{width:w,height:h}})],spacing:{before:0,after:0},alignment:docx.AlignmentType.CENTER}));
+     if(pi!==pages.length-1||i!==selectedFiles.length-1)children.push(new Paragraph({children:[new PageBreak()],spacing:{before:0,after:0}}));
+    }
+   }
+   setProgress(94,t('working'));
+   const out=new Document({sections:[{properties:{page:{size:{width:11906,height:16838},margin:{top:360,right:360,bottom:360,left:360}}},children}]});
+   const blob=await Packer.toBlob(out);
+   const name=selectedFiles.length===1?selectedFiles[0].name.replace(/\.pdf$/i,'')+'_Exact.docx':'PDF_Converted_Exact.docx';
+   const savedNotice=await saveOutput(blob,name);setProgress(100,t('done'));showMsg('message',t('visualNote')+'\n'+savedNotice,'success');addHistory('DOCX visual: '+name);registerSuccessfulOperation();
+  }else{
+   const all=[];
+   for(let i=0;i<selectedFiles.length;i++)all.push({name:selectedFiles[i].name,blocks:await convertOne(selectedFiles[i],i,selectedFiles.length)});
+   setProgress(94,t('working'));
+   all.forEach((fileDoc,di)=>{
+    if(di)children.push(new Paragraph({children:[new PageBreak()]}));
+    children.push(new Paragraph({text:fileDoc.name,heading:HeadingLevel.HEADING_1}));
+    fileDoc.blocks.forEach((p,pi)=>{
+     if(pi)children.push(new Paragraph({text:''}));
+     p.lines.filter(Boolean).forEach(line=>children.push(new Paragraph({children:[new TextRun({text:line,rightToLeft:/[\u0600-\u06FF]/.test(line)})],spacing:{after:100}})));
+    });
+   });
+   const out=new Document({sections:[{children}]});
+   const blob=await Packer.toBlob(out);
+   const name=selectedFiles.length===1?selectedFiles[0].name.replace(/\.pdf$/i,'')+'.docx':'PDF_Converted.docx';
+   const savedNotice=await saveOutput(blob,name);setProgress(100,t('done'));showMsg('message',t('approx')+'\n'+savedNotice,'warning');addHistory('DOCX text: '+name);registerSuccessfulOperation();
+  }
+ }catch(e){
+  showMsg('message',t('failed')+(e&&e.message?e.message:String(e)),'danger');
+  console.error('Conversion failed:',e);
+ }finally{
+  isConverting=false;updateFiles();
+  maybeShowInterstitial();
+ }
+};
+
+/* =========================
+   PDF TOOLS
+========================= */
+function parsePages(str,count){
+ const set=[];
+ for(let part of str.split(',')){
+  part=part.trim();if(!part)continue;
+  if(part.includes('-')){
+   const bits=part.split('-');if(bits.length!==2)throw Error(t('badRange'));
+   const [a,b]=bits.map(Number);
+   if(!Number.isInteger(a)||!Number.isInteger(b)||a<1||b>count||a>b)throw Error(t('badRange'));
+   for(let n=a;n<=b;n++)set.push(n-1);
+  }else{
+   const n=Number(part);if(!Number.isInteger(n)||n<1||n>count)throw Error(t('badRange'));
+   set.push(n-1);
+  }
+ }
+ return [...new Set(set)];
+}
+async function getPdf(file){return PDFLib.PDFDocument.load(await file.arrayBuffer());}
+async function downloadPdf(pdf,name){
+ const bytes=await pdf.save();
+ const savedNotice=await saveOutput(new Blob([bytes],{type:'application/pdf'}),name);
+ showMsg('toolMessage',savedNotice,'success');
+ registerSuccessfulOperation();
+}
+document.querySelectorAll('[data-tool]').forEach(btn=>btn.onclick=async()=>{
+ const file=$('toolFile').files[0];
+ if(!file)return showMsg('toolMessage',t('needTool'),'warning');
+ try{
+  const pdf=await getPdf(file),count=pdf.getPageCount(),range=$('pageRange').value.trim();
+  if(!range)return showMsg('toolMessage',t('emptyRange'),'warning');
+  const pages=parsePages(range,count);
+  if(!pages.length)throw Error(t('emptyRange'));
+  let out=await PDFLib.PDFDocument.create();
+  const op=btn.dataset.tool;
+  if(op==='split'){
+   const copied=await out.copyPages(pdf,pages);copied.forEach(p=>out.addPage(p));await downloadPdf(out,'PDF_Extracted.pdf');
+  }else if(op==='delete'){
+   const keep=Array.from({length:count},(_,i)=>i).filter(i=>!pages.includes(i));
+   if(!keep.length)throw Error('Cannot delete every page');
+   const copied=await out.copyPages(pdf,keep);copied.forEach(p=>out.addPage(p));await downloadPdf(out,'PDF_Pages_Removed.pdf');
+  }else if(op==='rotate'){
+   for(const i of pages){const p=pdf.getPage(i);p.setRotation(PDFLib.degrees((p.getRotation().angle+90)%360));}
+   await downloadPdf(pdf,'PDF_Rotated.pdf');
+  }else if(op==='reorder'){
+   const copied=await out.copyPages(pdf,pages);copied.forEach(p=>out.addPage(p));await downloadPdf(out,'PDF_Reordered.pdf');
+  }else if(op==='images'){
+   const src=await pdfjsLib.getDocument({data:await file.arrayBuffer()}).promise;
+   try{
+    for(const i of pages){
+     const page=await src.getPage(i+1),vp=page.getViewport({scale:2}),c=document.createElement('canvas');
+     c.width=Math.ceil(vp.width);c.height=Math.ceil(vp.height);
+     const ctx=c.getContext('2d');if(!ctx)throw new Error('Canvas context is unavailable');
+     await page.render({canvasContext:ctx,viewport:vp}).promise;
+     const blob=await new Promise((resolve,reject)=>c.toBlob(b=>b?resolve(b):reject(new Error('PNG export failed')),'image/png'));
+     await saveOutput(blob,`page-${i+1}.png`);c.width=c.height=1;
+    }
+   }finally{try{await src.destroy();}catch(e){}}
+   registerSuccessfulOperation();
+  }
+  if(op==='images')showMsg('toolMessage',t('toolDone')+' '+lastSaveNotice,'success');addHistory(op+': '+file.name);
+ }catch(e){showMsg('toolMessage',t('failed')+(e&&e.message?e.message:String(e)),'danger');}
+});
+$('mergeBtn').onclick=async()=>{
+ const fs=[...$('mergeFiles').files];
+ if(fs.length<2)return showMsg('toolMessage',t('mergeNeed'),'warning');
+ try{
+  const out=await PDFLib.PDFDocument.create();
+  for(const f of fs){const p=await getPdf(f),copied=await out.copyPages(p,p.getPageIndices());copied.forEach(x=>out.addPage(x));}
+  await downloadPdf(out,'PDF_Merged.pdf');
+  showMsg('toolMessage',t('toolDone')+' '+lastSaveNotice,'success');addHistory('Merged '+fs.length+' PDF files');
+ }catch(e){showMsg('toolMessage',t('failed')+(e&&e.message?e.message:String(e)),'danger');}
+};
+
+applyLang();
+updateFiles();
+
+/* Splash and native startup */
+
+/* Splash and native startup */
+function hideAppSplash(){
+ const splash = $('appSplash');
+ if(!splash || splash.classList.contains('hide')) return;
+
+ splash.classList.add('hide');
+ setTimeout(() => splash.remove(), 700);
+}
+
+if (window.cordova) {
+  document.addEventListener('deviceready', async () => {
+    setTimeout(hideAppSplash, 900);
+
+    console.log('[AdMob] Device ready');
+    console.log('[AdMob] Plugin:', typeof window.admob);
+
+    if (!window.admob) {
+      console.error('[AdMob] Plugin unavailable');
+      return;
+    }
+
+    try {
+      console.log('[AdMob] Starting initialization...');
+      await initAdMob();
+      console.log('[AdMob] Initialization completed');
+    } catch (error) {
+      console.error('[AdMob] Initialization failed:', error);
+    }
+  }, { once: true });
+} else {
+  window.addEventListener('load', () => {
+    setTimeout(hideAppSplash, 900);
+  }, { once: true });
+}
+
+</script>
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
