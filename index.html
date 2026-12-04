@@ -149,7 +149,7 @@ body{background:#f5f7fb;color:var(--ink);font-family:system-ui,-apple-system,"Se
 </div><div class="col-lg-4"><section hidden class="card p-3 p-md-4"><h5 class="section-title mb-2" data-i="history">آخر العمليات</h5><div id="history" class="small muted" data-i="noHistory">لا توجد عمليات بعد.</div><button id="clearHistory" class="btn btn-sm btn-link px-0 mt-2" data-i="clearHistory">مسح السجل</button></section></div></div>
 
 
-<section class="card p-3 p-md-4 my-4" id="pdf-guide" aria-labelledby="guideTitle">
+<section class="card p-3 p-md-4 my-4" id="pdf-guide" aria-labelledby="guideTitle" hidden>
  <div class="mb-3">
   <span class="badge text-bg-primary mb-2">PDF TO WORD PRO MAX</span>
   <h2 class="section-title h4 mb-2" id="guideTitle">دليل تحويل ملفات PDF إلى Word</h2>
@@ -272,19 +272,28 @@ body{background:#f5f7fb;color:var(--ink);font-family:system-ui,-apple-system,"Se
 <script src="cordova.js"></script>
 <!-- AdSense is loaded only in a normal web browser; Cordova apps keep AdMob only. -->
 <script>
+
 (function () {
   const isCordovaApp = !!(window.cordova || window.Capacitor);
-  const isWebBrowser = !isCordovaApp && !['file:', 'content:'].includes(window.location.protocol);
+  const isWebBrowser =
+    !isCordovaApp &&
+    !['file:', 'content:'].includes(window.location.protocol);
+
   if (!isWebBrowser) return;
-  if (document.querySelector('script[data-adsense="web-only"]')) return;
+
+  // Prevent loading AdSense more than once
+  if (document.getElementById('google-adsense-script')) return;
 
   const adsense = document.createElement('script');
+  adsense.id = 'google-adsense-script';
   adsense.async = true;
-  adsense.src = 'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4061762022306451';
+  adsense.src =
+    'https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4061762022306451';
   adsense.crossOrigin = 'anonymous';
-  adsense.dataset.adsense = 'web-only';
+
   document.head.appendChild(adsense);
 })();
+
 </script>
 <script src="https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.min.js"></script>
 <script>if(window.pdfjsLib)pdfjsLib.GlobalWorkerOptions.workerSrc='https://cdnjs.cloudflare.com/ajax/libs/pdf.js/3.11.174/pdf.worker.min.js';</script>
