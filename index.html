@@ -1102,16 +1102,20 @@ updateFiles();
 
 
 </script>
+<!-- Load Cordova only inside the native app -->
 <script>
 (function () {
-  const isCordova =
-    window.location.protocol === 'file:' ||
-    window.location.protocol === 'content:';
+  const protocol = window.location.protocol;
+  const hostname = window.location.hostname;
 
-  if (isCordova) {
-    const script = document.createElement('script');
-    script.src = 'cordova.js';
-    document.head.appendChild(script);
+  const isNativeApp =
+    protocol === 'file:' ||
+    protocol === 'content:' ||
+    hostname === 'localhost' ||
+    hostname === '127.0.0.1';
+
+  if (isNativeApp) {
+    document.write('<script src="cordova.js"><\/script>');
   }
 })();
 </script>
