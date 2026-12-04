@@ -23,6 +23,10 @@
 <meta name="twitter:description" content="Convert PDF to Word DOCX with Arabic, French and English OCR.">
 <meta name="twitter:image" content="img/LAFF512.png">
 <meta name="format-detection" content="telephone=no">
+<!-- Website Favicon -->
+<link rel="icon" type="image/png" href="img/LAFF512.png">
+<link rel="apple-touch-icon" href="img/LAFF512.png">
+<meta name="theme-color" content="#152b58">
 <link rel="canonical" href="https://lafdal1994-ai.github.io/">
 <meta name="google-adsense-account" content="ca-pub-4061762022306451">
 
@@ -104,17 +108,7 @@ body{background:#f5f7fb;color:var(--ink);font-family:system-ui,-apple-system,"Se
 </style>
 </head>
 <body>
-<div id="appSplash">
- <div class="splash-glow glow-one"></div><div class="splash-glow glow-two"></div>
- <div class="splash-content">
-  <div class="splash-logo-wrap"><div class="splash-ring"></div><img src="img/LAFF512.png" class="splash-logo" alt="PDF to Word "></div>
-  <h1>PDF to Word</h1><div class="splash-pro">PRO MAX</div>
-  <p data-i="splashDesc">Convert PDF to Word with OCR</p>
-  <div class="splash-loader"><span></span><span></span><span></span><span></span><span></span></div>
-  <div class="splash-loading" data-i="splashLoading">جاري تجهيز التطبيق...</div>
- </div>
- <div class="splash-footer"><span>POWERED BY</span><strong>LAFDAL YAHIA</strong></div>
-</div>
+
 
 <nav class="navbar sticky-top"><div class="container py-2 d-flex align-items-center justify-content-between">
  <div class="d-flex align-items-center gap-2"><div class="brand-mark"><i class="bi bi-file-earmark-word"></i></div><div><div class="fw-bold">PDF to Word <span class="text-primary"></span></div><small class="muted">OCR • Layout • PDF Tools</small></div></div>
@@ -1098,39 +1092,7 @@ updateFiles();
 /* Splash and native startup */
 
 /* Splash and native startup */
-function hideAppSplash(){
- const splash = $('appSplash');
- if(!splash || splash.classList.contains('hide')) return;
 
- splash.classList.add('hide');
- setTimeout(() => splash.remove(), 700);
-}
-
-if (window.cordova) {
-  document.addEventListener('deviceready', async () => {
-    setTimeout(hideAppSplash, 900);
-
-    console.log('[AdMob] Device ready');
-    console.log('[AdMob] Plugin:', typeof window.admob);
-
-    if (!window.admob) {
-      console.error('[AdMob] Plugin unavailable');
-      return;
-    }
-
-    try {
-      console.log('[AdMob] Starting initialization...');
-      await initAdMob();
-      console.log('[AdMob] Initialization completed');
-    } catch (error) {
-      console.error('[AdMob] Initialization failed:', error);
-    }
-  }, { once: true });
-} else {
-  window.addEventListener('load', () => {
-    setTimeout(hideAppSplash, 900);
-  }, { once: true });
-}
 
 </script>
 <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
